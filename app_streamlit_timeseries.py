@@ -114,8 +114,8 @@ st.markdown(
 # --- Navigation Bar ---
 st.markdown("""
 <div class="navbar">
-  <a href="http://localhost:8501" target="_blank">Compare App</a>
-  <a href="http://localhost:8503" class="active">Timeseries App</a>
+  <a href="https://visuview-ai-compare.streamlit.app/" target="_blank">Compare App</a>
+  <a href="https://visuview-ai-timeseries.streamlit.app/" class="active">Timeseries App</a>
 </div>
 """, unsafe_allow_html=True)
 
